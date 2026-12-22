@@ -5,21 +5,21 @@
 class Summon < Formula
   desc "Connect your machines' Rex servers over your own Tailscale mesh"
   homepage "https://github.com/hansbala/summon"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hansbala/summon/releases/download/v0.1.0/summon_darwin_amd64.tar.gz"
-      sha256 "5856b7b3c26a60d23989f2fbf19fb48f219c7f0f6b7114621b8a6eb36ec1228d"
+      url "https://github.com/hansbala/summon/releases/download/v0.1.1/summon_darwin_amd64.tar.gz"
+      sha256 "b7c765b0094215b3a0a46d0111cda13fb8fabe69cd6b234334f5481533dee01e"
 
       define_method(:install) do
         bin.install "summon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hansbala/summon/releases/download/v0.1.0/summon_darwin_arm64.tar.gz"
-      sha256 "1554e83990719267639e34a733150d66fe11b98fe1abb178c8578bc7dad509d3"
+      url "https://github.com/hansbala/summon/releases/download/v0.1.1/summon_darwin_arm64.tar.gz"
+      sha256 "e5117f5c8b53a5f4ec55a968b5f6b33367ffd562be554f4c2516a748ea3dbf49"
 
       define_method(:install) do
         bin.install "summon"
@@ -29,15 +29,15 @@ class Summon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hansbala/summon/releases/download/v0.1.0/summon_linux_amd64.tar.gz"
-      sha256 "d2af06d9ffa8d3783bb49baa48f49b74341f874b5ad0dd963e75bed534eb6069"
+      url "https://github.com/hansbala/summon/releases/download/v0.1.1/summon_linux_amd64.tar.gz"
+      sha256 "5cc657bea3f25c18bf31c45a36a2629f51aa68fe9442cd8846b5fe2b5cd3a341"
       define_method(:install) do
         bin.install "summon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hansbala/summon/releases/download/v0.1.0/summon_linux_arm64.tar.gz"
-      sha256 "e4e5fa9a98302c2c9f1e273b9f3a2562bfc21981cf6743392b1e3b1e808d7949"
+      url "https://github.com/hansbala/summon/releases/download/v0.1.1/summon_linux_arm64.tar.gz"
+      sha256 "5de76430602b73271958fdb56f82c05a65a8e499cbe7095976d552301a30acb6"
       define_method(:install) do
         bin.install "summon"
       end
